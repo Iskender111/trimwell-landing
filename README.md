@@ -11,3 +11,13 @@ Single-file static page: `index.html`. Served by GitHub Pages from the repositor
 - `method.html`: how the benchmark works and how the targets are set.
 - "At least X%" figures are pilot targets and are labelled as such. Measured results come from the report of 2026-12-05.
 - `assets/marketing/`: PNG versions of the three hero views, for decks and posts. The page itself does not load them.
+
+## Deploy to Firebase Hosting
+
+Live at https://trimwell.web.app (Hosting site `trimwell` in Firebase project `simply-compress`). Files are served from the repository root exactly as they are; there is no build step.
+
+```powershell
+firebase login                                   # once per machine
+firebase hosting:channel:deploy preview          # temporary preview URL
+firebase deploy --only hosting                   # production
+```
